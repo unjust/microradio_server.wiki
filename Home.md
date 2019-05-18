@@ -10,6 +10,9 @@ We want to publish multiple streams to Youtube and FB to save $ on paying for ba
 ## Technologies
 
 - Server with nginx and rtmp streaming
+Using this docker image https://hub.docker.com/r/tiangolo/nginx-rtmp/
+More about rtmp module https://github.com/arut/nginx-rtmp-module
+
 We used this post for a how to setup:
 https://www.vultr.com/docs/setup-nginx-rtmp-on-ubuntu-14-04
 
@@ -26,8 +29,16 @@ then go to `rtmp://36.109.22.103/live/KEY` to receive the stream.
 It would be nice to figure out how multiple people, machines can contribute.
 
 ## Challenges
+
+- Facebook and rtmps
 Right now, facebook only uses `rtmps` protocol, which the `nginx` config doesnt like.
 We are stuck trying to get `stunnel` to work - https://dev.to/lax/rtmps-relay-with-stunnel-12d3.
+
+- Dynamic IP
+The Google instance is an ephemeral IP. We can get a static one at no cost, but also set up Dynamic IP with namecheap.
+
+- Bandwidth tests
+The stream from my home broadcast sucks. We need to figure out good bandwidth strategy.
 
 ### Equipment needs
 Sound equipment - turntables, mic, cdjs, support for digital dj setup, mixer
@@ -37,5 +48,3 @@ Computer to upload the stream
 Good internet bandwidth to handle the upload and also support peoples use
 A streaming service
 Website/hosting
-
-

@@ -9,24 +9,24 @@ We want to publish multiple streams to Youtube and FB to save $ on paying for ba
 
 ## Technologies
 
-- Server with nginx and rtmp streaming
-Using this docker image https://hub.docker.com/r/tiangolo/nginx-rtmp/
+### Server with nginx and rtmp streaming
+Using this docker image
+https://hub.docker.com/r/tiangolo/nginx-rtmp/
 More about rtmp module https://github.com/arut/nginx-rtmp-module
-
 We used this post for a how to setup:
 https://www.vultr.com/docs/setup-nginx-rtmp-on-ubuntu-14-04
 
 To publish multiple streams, using this post to add different apps like Youtube to the config `nginx.conf`
 https://www.iamjack.co.uk/
 
-- OBS to broadcast the stream
+### OBS to broadcast the stream
 https://obsproject.com/
 In settings, use `rtmp://SERVER_IP/NAME_OF_STREAM` and input a key.
 Example `rtmp://36.109.22.103/live`
 
 then go to `rtmp://36.109.22.103/live/KEY` to receive the stream.
 
-It would be nice to figure out how multiple people, machines can contribute.
+It would be nice to figure out how multiple people on different machines can contribute.
 
 ## Challenges
 

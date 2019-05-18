@@ -69,15 +69,8 @@ https://www.vultr.com/docs/setup-nginx-rtmp-on-ubuntu-14-04
 https://obsproject.com/forum/threads/how-to-set-up-your-own-private-rtmp-server-using-nginx.12891/page-31
 https://hackernoon.com/going-live-with-google-cloud-compute-engine-70542da89aa8
 
-
 https://www.wowza.com/docs/set-up-wowza-streaming-engine-on-google-cloud-platform?fbclid=IwAR3SwxRhODGf4jNfbADzn7PLV69d-AFUyKHe86Qat5fVZocn70gN6aJhm7U
-
 License ET1E4-QvQpj-ettf4-nHmFV-7j9kn-wAWk8-7R64MFcrHwzm
-
-
-Using https://vultr.com 
-And also google cloud 
-https://www.vultr.com/docs/setup-nginx-rtmp-on-ubuntu-14-04
 
 Docker image
 https://hub.docker.com/r/tiangolo/nginx-rtmp/
@@ -91,9 +84,7 @@ http://nginx-rtmp.blogspot.com/
 https://sourceforge.net/adobe/smp/home/Strobe%20Media%20Playback/
 
 
-
 https://www.google.com/webmasters/verification/verification?domain=test2.cerosyunos.io.&pli=1
-
 
 Dynamic IP
 https://www.namecheap.com/support/knowledgebase/article.aspx/595/11/how-do-i-enable-dynamic-dns-for-a-domain

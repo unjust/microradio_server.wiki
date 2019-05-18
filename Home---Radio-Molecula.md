@@ -28,6 +28,10 @@ Example `rtmp://36.109.22.103/live`
 
 It would be nice to figure out how multiple people on different machines can contribute.
 
+### Website
+right now we have https://radiomolecula.com/ and https://molecularadio.com/
+with namecheap and site hosted on Netlify
+
 ## Challenges
 
 - Facebook and rtmps  

@@ -1,6 +1,4 @@
-Welcome to the Radio Molecula wiki
-
-# How to make a radio :)
+# Radio Molecula :)
 
 The goal of this project is to have a platform to publish content like dj/artist performances, news from Lima, Peru. Performances can have optional visuals or collaboration from people remotely. The setup to stream content could be remote and accessible from different parts of Lima.
 

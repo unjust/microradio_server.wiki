@@ -22,4 +22,9 @@ Because of this we have decided to go with an Ubuntu 14.04 instance rather than 
 ## Troubleshooting
 
 View logs Ubuntu 14.04, 16.04, and 16.10: `/var/log/syslog`  
-run `sudo docker ps` and `sudo docker images` to see if container is running or image had been built
+run `sudo docker ps` and `sudo docker images` to see if container is running or image had been built .  
+
+get into docker image `sudo docker exec -it radiomolecula-server bin/bash`
+and view logs `/var/log/nginx/error.log` (does this work?)
+
+or `docker logs radiomolecula-server`

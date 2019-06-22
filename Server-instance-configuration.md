@@ -1,7 +1,7 @@
 Right now we are using Google Cloud Compute.  
-The goal of configuring the instance is to not have everything rely on google, in case we need to change providers.
+The goal of configuring the instance is to not have everything tightly coupled with Google, in case we need to change providers.
 
-Because of this we have decided to go with an Ubuntu 14.04 instance rather than the docker optimized container os of google. This way we can use the same OS image on AWS if we need to. Alos the docker image had no capabilities other than nginx.
+Because of this we have decided to go with an Ubuntu 14.04 instance rather than the docker optimized container os of Google. This way we can use the same OS image on AWS or another cloud service if we need to. Alos the docker image had no capabilities other than nginx.
 
 ## Elements of the instance:
 - OS Ubuntu 14.04  
@@ -12,7 +12,7 @@ Because of this we have decided to go with an Ubuntu 14.04 instance rather than 
 
 1. Make sure `startup.sh` and `Dockerfile` and `nginx.config` are in bucket on [Google Storage](https://console.cloud.google.com/storage/browser?project=nonameradio)
 
-2. Create instance from [`instance-template-ubuntu-1404-1`](https://console.cloud.google.com/compute/instanceTemplates/list?project=nonameradio) which replaces the following steps:
+2. Create instance from [`instance-template-ubuntu-1404-1`] with region `southamerica-east1 (Sao Paulo)` (https://console.cloud.google.com/compute/instanceTemplates/list?project=nonameradio) which replaces the following steps:
 > 2. Select image from from Ubuntu OS 14.04
 >   - Designate startup script with metadata field `startup-script-url` and `gs://radiomolecula-nginx-config/startup.sh` https://cloud.google.com/compute/docs/startupscript  
 >  - startup script downloads `nginx.config` and our `Dockerfile` 
@@ -21,4 +21,5 @@ Because of this we have decided to go with an Ubuntu 14.04 instance rather than 
 
 ## Troubleshooting
 
-View logs Ubuntu 14.04, 16.04, and 16.10: `/var/log/syslog`
+View logs Ubuntu 14.04, 16.04, and 16.10: `/var/log/syslog`  
+run `sudo docker ps` and `sudo docker images` to see if container is running or image had been built

@@ -11,11 +11,13 @@ Because of this we have decided to go with an Ubuntu 14.04 instance rather than 
 - nginx config from  
 
 1. Make sure `startup.sh` and `Dockerfile` and `nginx.config` are in bucket on [Google Storage](https://console.cloud.google.com/storage/browser?project=nonameradio)
-2. Config instance from Ubuntu OS 14.04
-  - Designate startup script with metadata field `startup-script-url` and `gs://radiomolecula-nginx-config/startup.sh` https://cloud.google.com/compute/docs/startupscript  
-3. startup script downloads `nginx.config` and our `Dockerfile` 
-  - this builds the image `radiomolecula-image` based on `nginx-rtmp` but with our own nginx config
-  - runs the container `radiomolecula-server`
+
+2. Create instance from [`instance-template-ubuntu-1404-1`](https://console.cloud.google.com/compute/instanceTemplates/list?project=nonameradio) which replaces the following steps:
+> 2. Select image from from Ubuntu OS 14.04
+>   - Designate startup script with metadata field `startup-script-url` and `gs://radiomolecula-nginx-config/startup.sh` https://cloud.google.com/compute/docs/startupscript  
+>  - startup script downloads `nginx.config` and our `Dockerfile` 
+>     - this builds the image `radiomolecula-image` based on `nginx-rtmp` but with our own nginx config
+>     - runs the container `radiomolecula-server`
 
 ## Troubleshooting
 

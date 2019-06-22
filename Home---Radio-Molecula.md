@@ -2,15 +2,15 @@
 
 The goal of this project is to have a platform to publish content like dj/artist performances, news from Lima, Peru. Performances can have optional visuals or collaboration from people remotely. The setup to stream content could be remote and accessible from different parts of Lima.
 
-We are currently using a [Google cloud account](https://console.cloud.google.com/compute/instancesDeta) to stream `radiotest-2`.  
+We are currently using a [Google cloud account](https://console.cloud.google.com/compute/instancesDeta) to host the streaming server.  
 [Vultr ](https://www.vultr.com) was another service we were looking at.
 
-We want to publish multiple streams to Youtube and FB to save $ on paying for bandwidth.
+**Technical goal**: We want to publish multiple streams to Youtube and FB to save $ on paying for bandwidth.
 
 ## Technologies
 
 ### Server with nginx and rtmp streaming
-Using this docker image  
+Using this docker image to extend 
 https://hub.docker.com/r/tiangolo/nginx-rtmp/
 
 More about rtmp module https://github.com/arut/nginx-rtmp-module  
@@ -18,6 +18,8 @@ and how to set up nginx  https://www.vultr.com/docs/setup-nginx-rtmp-on-ubuntu-1
 
 To publish multiple streams, using this post to add different apps like Youtube to the config `nginx.conf`  
 https://www.iamjack.co.uk/blog/post/setting-multistream-server-nginx
+
+How we are starting the server/configuring the instance
 
 ### OBS to broadcast the stream
 https://obsproject.com/  

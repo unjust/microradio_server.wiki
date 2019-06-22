@@ -1,1 +1,3 @@
-Welcome to the radio_molecula wiki!
+
+
+[Config server instance](https://github.com/unjust/radio_molecula/wiki/Server-instance-configuration)

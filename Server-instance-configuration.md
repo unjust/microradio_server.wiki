@@ -10,9 +10,9 @@ Because of this we have decided to go with an Ubuntu 14.04 instance rather than 
 - startup script installs docker and build/run image from our Dockerfile
 - nginx config from  
 
-1. Make sure `startup.sh` and `Dockerfile` and `nginx.config` are in bucket on [Google Storage](https://console.cloud.google.com/storage/browser?project=nonameradio)
+1. Make sure `startup.sh` is in a bucket (`radiomolecula-nginx-config`) on [Google Storage](https://console.cloud.google.com/storage/browser?project=nonameradio). Should also have folders with a `Dockerfile` for each service, stunnel and nginx
 
-2. Create instance from [`instance-template-ubuntu-1404-0`](https://console.cloud.google.com/compute/instanceTemplates/list?project=nonameradio) with region `southamerica-east1 (Sao Paulo)`  which replaces the following steps:
+2. Create instance from [`instance-template-ubuntu-1404-solid`](https://console.cloud.google.com/compute/instanceTemplates/list?project=nonameradio) with region `southamerica-east1 (Sao Paulo)`  which replaces the following steps:
 > 2. Select image from from Ubuntu OS 14.04
 >   - Designate startup script with metadata field `startup-script-url` and `gs://radiomolecula-nginx-config/startup.sh` https://cloud.google.com/compute/docs/startupscript  
 >  - startup script downloads `nginx.config` and our `Dockerfile` 

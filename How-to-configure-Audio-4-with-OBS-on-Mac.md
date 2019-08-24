@@ -1,6 +1,6 @@
-Software needed:
-Wavtap
-LineIn
+Software needed:<br>
+Wavtap<br>
+LineIn<br><br>
 
 In LineIn
 ![](https://raw.githubusercontent.com/unjust/radio_molecula/master/received_575563366585635.png?token=AEVIDY3HQMYQUBGC6325E6K5NKVIK)

@@ -1,0 +1,4 @@
+Software needed:
+Wavtap
+LineIn
+

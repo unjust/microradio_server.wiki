@@ -56,3 +56,6 @@ Computer to upload the stream
 Good internet bandwidth to handle the upload and also support peoples use  
 A streaming service  
 Website/hosting  
+
+OBS settings for youtube
+https://www.youtube.com/watch?v=pBQWUnKzQtA

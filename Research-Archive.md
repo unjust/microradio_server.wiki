@@ -72,7 +72,8 @@ More about rtmp module
 * https://github.com/arut/nginx-rtmp-module
 * rtmp directives documentation https://github.com/arut/nginx-rtmp-module/wiki/Directives
 
-https://hackernoon.com/nginx-nginx-rtmp-module-ffmpeg-build-live-video-streaming-server-88a52f7bab6f
+https://hackernoon.com/nginx-nginx-rtmp-module-ffmpeg-build-live-video-streaming-server-88a52f7bab6f. 
+Multiple streams/multiplex https://ricardobalk.nl/blog/RTMP%20Multiplexer%20with%20Nginx.html
 
 https://www.wowza.com/docs/set-up-wowza-streaming-engine-on-google-cloud-platform?fbclid=IwAR3SwxRhODGf4jNfbADzn7PLV69d-AFUyKHe86Qat5fVZocn70gN6aJhm7U
 License ET1E4-QvQpj-ettf4-nHmFV-7j9kn-wAWk8-7R64MFcrHwzm
@@ -101,6 +102,6 @@ Find a script to ping dynamic dns with update
 https://www.namecheap.com/support/knowledgebase/article.aspx/29/11/how-do-i-use-a-browser-to-dynamically-update-the-hosts-ip
 https://www.netlify.com/docs/custom-domains/#dns-configuration
 
-Embedded players
+### Embedded players
 https://stackoverflow.com/questions/39275889/how-to-embed-new-youtubes-live-video-permanent-url. 
 https://developers.facebook.com/docs/plugins/embedded-video-player/. 

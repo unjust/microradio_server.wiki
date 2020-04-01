@@ -3,8 +3,9 @@ Wavtap<br>
 LineIn<br><br>
 
 In LineIn
-![](https://raw.githubusercontent.com/unjust/radio_molecula/master/received_575563366585635.png?token=AEVIDY3HQMYQUBGC6325E6K5NKVIK)
+![](https://user-images.githubusercontent.com/92090/78161174-aa11a700-740a-11ea-9616-e546fb644290.png)
+
 
 In the OS sound configuration
-![](https://raw.githubusercontent.com/unjust/radio_molecula/master/received_1262297827281124.png?token=AEVIDY6SE4SBFAZBAVTA7AK5NKU46)
+https://user-images.githubusercontent.com/92090/78161193-b0078800-740a-11ea-8461-8568ad3e82f9.png
 

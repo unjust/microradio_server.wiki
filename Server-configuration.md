@@ -7,6 +7,20 @@ Because of this we have decided to go with an Ubuntu 14.04 instance rather than 
 
 Also the docker image had no capabilities other than nginx, so a good separation of services.
 
+#### Table of Contents  
+[Elements of the system](#elements-of-the-system)  
+* [nginx-rtmp](#nginx-rtmp)  
+* [stunnel](#stunnel)  
+ 
+[Server instance](#server-instance)  
+* [Starting an instance](#starting-an-instance)  
+* [Behind the scenes](#behind-the-scenes)  
+* [SSH into an instance](#ssh-into-instance)
+ 
+[Troubleshooting](#troubleshooting)  
+[Making changes to the server](#making-changes)  
+
+
 ## Elements of the system
 
 - OS Ubuntu 14.04
@@ -92,7 +106,7 @@ gcloud compute ssh --project nonameradio --zone southamerica-east1-b   instance-
 [Go here for more about troubleshooting](https://github.com/unjust/radio_molecula/wiki/Server-troubleshooting/)
 
 
-## Making changes to server
+## Making changes
 
 To make changes to the Dockerfiles or configs in https://github.com/unjust/radio_molecula/tree/master/server, first cut a development branch.
 

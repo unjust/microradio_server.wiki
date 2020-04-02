@@ -78,6 +78,7 @@ All of this can be found in `radio_nginx.config`
 ## Can OBS connect to the streaming server?
 
 **Yes, but theres a problem with the youtube or facebook stream**  
+
 Verify that the stream itself works by opening the rtmp stream link you put in OBS in VLC (`rtmp://THE_IP/live`)
 
 If it displays, then the rtmp server is receiving but something is wrong when passing to the other apps, which
@@ -85,7 +86,7 @@ could be something in the config of the individual apps in `radio_nginx.config`.
 
 At this point, verify the stream keys in the config and test the fb stream and yt streams separately to figure out if its just one of the configs.
 
-** No its not connecting at all**  
+**No, its not connecting at all**  
 
 In this case its good to verify that the container is running (see above)  
 Get into the container and look around. 

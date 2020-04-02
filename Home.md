@@ -1,17 +1,22 @@
+
 # Micro Radio
 
+
 ## The project
-The goal of this project is to have a platform to publish alternative content music, animation, news from Lima, Peru. Music performances can have visuals so as not to be sad alone dj style. Performances can have collaboration from people remotely. The setup to stream content should be remote and accessible from different parts of Lima and/or the world.
+The goal of this project is to have an accessible, collaborative platform to publish alternative content - music, animation, news - from Lima, Peru. 
+
+Performances can have collaboration from people remotely. Music performances can have visuals so as not to be sad-alone-dj-style.  The setup to stream content should be distributable and accessible from different parts of Lima and/or the world.
 
 #### Table of Contents  
-[Technologies](#tech) 
-[Streaming server](#server) 
+[Technologies](#technologies)  
+[Streaming server](g-streamin-server)  
 [OBS](#obs)   
-[Website](#web)  
+[Website](#website)  
 [Challenges](#challenges)  
+[Equipment Needs](#equipment-needs)  
 
     
-<a name="tech"/>
+
 ## Technologies
 
 If you want to learn how to start up an instance of the streaming server - [go here](https://github.com/unjust/radio_molecula/wiki/Server-instance-configuration)
@@ -25,8 +30,10 @@ Other services
 **Technical goal**: 
 We want to publish multiple streams to Youtube FB Twitch and save $ on paying for bandwidth.
 
-<a name="server"/>
-### Streaming Server (nginx + rtmp)
+
+### Streaming Server 
+
+nginx + rtmp
 
 We spin up an Ubuntu instance on Google Cloud.
 This instance uses docker to spin up the nginx-rtmp service.
@@ -38,8 +45,8 @@ To publish multiple streams, we edit the config `nginx.conf`
 https://www.iamjack.co.uk/blog/post/setting-multistream-server-nginx
 https://ricardobalk.nl/blog/RTMP%20Multiplexer%20with%20Nginx.html
 
-<a name="obs"/>
-### OBS Broadcast Software
+
+### OBS 
 
 https://obsproject.com/  
 In settings, use `rtmp://SERVER_IP/NAME_OF_STREAM` and input a key (sometimes we skip this key) 
@@ -50,7 +57,6 @@ then go to `rtmp://36.109.22.103/live/KEY` to receive the stream.
 We are working on ways for different people / multiple machines to contribute.
 More about that here.
 
-<a name="web"/>
 ## Website
 
 Right now we have https://radiomolecula.com/ and https://molecularadio.com/
@@ -74,9 +80,10 @@ The stream from my home broadcast sucks. We need to figure out good bandwidth st
 
 - Youtube copyright
 Youtube always seems to have a problem with some song or content, sometimes their errors make no sense.
-Maybe we dont broadcast on yt and just use fb and twitch.
+Maybe we don't broadcast on yt and just use fb and twitch.
 
 ### Equipment needs
+
 * A streaming service or our gcloud server  
 * Website/hosting 
 * Good internet bandwidth to handle the upload and also support peoples use 

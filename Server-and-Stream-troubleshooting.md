@@ -16,6 +16,7 @@ Our project is names `nonameradio` so for example:
 gcloud compute ssh --project nonameradio --zone southamerica-east1-b instance-template-ubuntu-1404-solid-1                                                                               
 ```
 
+
 ## Verify the containers are up
 
 run `sudo docker ps` or `sudo docker container list` to see if container is running 
@@ -24,6 +25,8 @@ run `sudo docker ps` or `sudo docker container list` to see if container is runn
 
 If you need to, verify if the images got built correctly -  
 run `sudo docker ps` and `sudo docker images` to see image had been built
+
+
 
 ## See what happened at instance startup
 
@@ -34,6 +37,7 @@ View logs Ubuntu 14.04, 16.04, and 16.10: at `/var/log/syslog`
 `tail -f /var/log/syslog | grep startup:` to see the status messages we printed in our script.
 
 Here you may be able to see things going wrong when starting up the containers.
+
 
 ## Debug the docker containers
 
@@ -50,6 +54,7 @@ If the container already exited, start a new one up but view the output with
 
 Remember the images are in `/radio_config` so cd into that directory before attempting to run an image.
 More here: https://vsupalov.com/debug-docker-container/
+
 
 ### To get into docker container
 
@@ -81,11 +86,13 @@ could be something in the config of the individual apps in `radio_nginx.config`.
 At this point, verify the stream keys in the config and test the fb stream and yt streams separately to figure out if its just one of the configs.
 
 ** No its not connecting at all**  
+
 In this case its good to verify that the container is running (see above)  
 Get into the container and look around. 
 
 View logs on the rtmp-nginx instance at `/var/log/nginx/error.log` `/var/log/nginx/access.log`
 
 `/usr/local/nginx` on the instance has files...
+
 Maybe restart nginx with...
 

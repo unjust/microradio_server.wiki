@@ -41,7 +41,8 @@ This instance uses docker to spin up the nginx-rtmp service.
 More about rtmp module https://github.com/arut/nginx-rtmp-module  
 and how to set up nginx  https://www.vultr.com/docs/setup-nginx-rtmp-on-ubuntu-14-04
 
-To publish multiple streams, we edit the config `nginx.conf`
+To publish multiple streams, we edit the config `nginx.conf`  
+Info on configs:
 https://www.iamjack.co.uk/blog/post/setting-multistream-server-nginx
 https://ricardobalk.nl/blog/RTMP%20Multiplexer%20with%20Nginx.html
 
@@ -54,17 +55,16 @@ In settings, use `rtmp://SERVER_IP/NAME_OF_STREAM` and input a key (sometimes we
 Example `rtmp://36.109.22.103/live`  
 then go to `rtmp://36.109.22.103/live/KEY` to receive the stream.
 
-We are working on ways for different people / multiple machines to contribute.
+We are working on ways for different people / multiple machines to contribute.  
 More about that here.
 
 ## Website
 
-Right now we have https://radiomolecula.com/ and https://molecularadio.com/
+~~Right now we have https://radiomolecula.com/ and https://molecularadio.com/~~
 with Namecheap and site hosted on Netlify.
 
-These are getting cancelled soon if we change our name.
+**These are getting cancelled soon if we change our name.**
 
-<a name="challenges"/>
 ## Challenges
 
 - Facebook and rtmps  
@@ -72,14 +72,14 @@ Right now, facebook only uses `rtmps` protocol, which the `nginx` config doesnt 
 We are using `stunnel` to get this protocol - https://dev.to/lax/rtmps-relay-with-stunnel-12d3.
 
 - Dynamic IP  
-The Google instance is an ephemeral IP. 
+The Google instance is an ephemeral IP.  
 We can get a static one at no cost, but also set up Dynamic IP with namecheap.
 
-- Bandwidth tests  
+- Bandwidth tests   
 The stream from my home broadcast sucks. We need to figure out good bandwidth strategy.
 
-- Youtube copyright
-Youtube always seems to have a problem with some song or content, sometimes their errors make no sense.
+- Youtube copyright  
+Youtube always seems to have a problem with some song or content, sometimes their errors make no sense.  
 Maybe we don't broadcast on yt and just use fb and twitch.
 
 ### Equipment needs

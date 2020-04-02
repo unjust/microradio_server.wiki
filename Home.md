@@ -1,61 +1,87 @@
-# Radio Molecula :)
+# Micro Radio
 
-If you want to learn how to start up an instance quick - [go here](https://github.com/unjust/radio_molecula/wiki/Server-instance-configuration)
+## The project
+The goal of this project is to have a platform to publish alternative content music, animation, news from Lima, Peru. Music performances can have visuals so as not to be sad alone dj style. Performances can have collaboration from people remotely. The setup to stream content should be remote and accessible from different parts of Lima and/or the world.
 
-The goal of this project is to have a platform to publish content like dj/artist performances, news from Lima, Peru. Performances can have optional visuals or collaboration from people remotely. The setup to stream content could be remote and accessible from different parts of Lima.
+#### Table of Contents  
+[Technologies](#tech) 
+[Streaming server](#server) 
+[OBS](#obs)   
+[Website](#web)  
+[Challenges](#challenges)  
 
-We are currently using a [Google cloud account](https://console.cloud.google.com/compute/instancesDeta) to host the streaming server.  
-[Vultr ](https://www.vultr.com) was another service we were looking at.
-
-**Technical goal**: We want to publish multiple streams to Youtube and FB to save $ on paying for bandwidth.
-
+    
+<a name="tech"/>
 ## Technologies
 
-### Server with nginx and rtmp streaming
-Using this docker image to extend 
-https://hub.docker.com/r/tiangolo/nginx-rtmp/
+If you want to learn how to start up an instance of the streaming server - [go here](https://github.com/unjust/radio_molecula/wiki/Server-instance-configuration)
+
+We are currently using a [Google cloud account](https://console.cloud.google.com/compute/instancesDeta) to host the streaming server.  
+
+Other services
+[Streamyard] (https://www.streamyard.com)
+[Vultr ](https://www.vultr.com) was another service we were looking at.
+
+**Technical goal**: 
+We want to publish multiple streams to Youtube FB Twitch and save $ on paying for bandwidth.
+
+<a name="server"/>
+### Streaming Server (nginx + rtmp)
+
+We spin up an Ubuntu instance on Google Cloud.
+This instance uses docker to spin up the nginx-rtmp service.
 
 More about rtmp module https://github.com/arut/nginx-rtmp-module  
 and how to set up nginx  https://www.vultr.com/docs/setup-nginx-rtmp-on-ubuntu-14-04
 
-To publish multiple streams, using this post to add different apps like Youtube to the config `nginx.conf`  
+To publish multiple streams, we edit the config `nginx.conf`
 https://www.iamjack.co.uk/blog/post/setting-multistream-server-nginx
+https://ricardobalk.nl/blog/RTMP%20Multiplexer%20with%20Nginx.html
 
-How we are starting the server/configuring the instance
+<a name="obs"/>
+### OBS Broadcast Software
 
-### OBS to broadcast the stream
 https://obsproject.com/  
-In settings, use `rtmp://SERVER_IP/NAME_OF_STREAM` and input a key.  
+In settings, use `rtmp://SERVER_IP/NAME_OF_STREAM` and input a key (sometimes we skip this key) 
 
 Example `rtmp://36.109.22.103/live`  
- then go to `rtmp://36.109.22.103/live/KEY` to receive the stream.
+then go to `rtmp://36.109.22.103/live/KEY` to receive the stream.
 
-It would be nice to figure out how multiple people on different machines can contribute.
+We are working on ways for different people / multiple machines to contribute.
+More about that here.
 
-### Website
-right now we have https://radiomolecula.com/ and https://molecularadio.com/
-with namecheap and site hosted on Netlify
+<a name="web"/>
+## Website
 
+Right now we have https://radiomolecula.com/ and https://molecularadio.com/
+with Namecheap and site hosted on Netlify.
+
+These are getting cancelled soon if we change our name.
+
+<a name="challenges"/>
 ## Challenges
 
 - Facebook and rtmps  
 Right now, facebook only uses `rtmps` protocol, which the `nginx` config doesnt like.
-We are stuck trying to get `stunnel` to work - https://dev.to/lax/rtmps-relay-with-stunnel-12d3.
+We are using `stunnel` to get this protocol - https://dev.to/lax/rtmps-relay-with-stunnel-12d3.
 
 - Dynamic IP  
-The Google instance is an ephemeral IP. We can get a static one at no cost, but also set up Dynamic IP with namecheap.
+The Google instance is an ephemeral IP. 
+We can get a static one at no cost, but also set up Dynamic IP with namecheap.
 
 - Bandwidth tests  
 The stream from my home broadcast sucks. We need to figure out good bandwidth strategy.
 
-### Equipment needs
-Sound equipment - turntables, mic, cdjs, support for digital dj setup, mixer  
-Video equipment, for streaming visuals ;)
-Studio space ?  
-Computer to upload the stream  
-Good internet bandwidth to handle the upload and also support peoples use  
-A streaming service  
-Website/hosting  
+- Youtube copyright
+Youtube always seems to have a problem with some song or content, sometimes their errors make no sense.
+Maybe we dont broadcast on yt and just use fb and twitch.
 
-OBS settings for youtube
-https://www.youtube.com/watch?v=pBQWUnKzQtA
+### Equipment needs
+* A streaming service or our gcloud server  
+* Website/hosting 
+* Good internet bandwidth to handle the upload and also support peoples use 
+* Computer to upload the stream   
+* Sound equipment - turntables, mic, cdjs, support for digital dj setup, mixer  
+* Video equipment, for streaming visuals ;)
+* Studio space ?  
+ 

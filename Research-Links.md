@@ -1,11 +1,12 @@
+* OBS in 30 minutes: https://www.youtube.com/watch?v=r7teWxV5BCE  
+* https://medium.com/@michielgardner/live-streaming-tips-tricks-7d645833ce81  
+* https://medium.com/@michielgardner/iphone-live-streaming-met-een-externe-geluidskaart-of-microfoon-c778437aa78
+
 # List of links we looked at
 
-https://www.wikihow.com/Create-an-Internet-Radio-Station  
-http://wiki.shoutcast.com/wiki/SHOUTcast_Getting_Started_Guide  
+* https://www.wikihow.com/Create-an-Internet-Radio-Station  
+* http://wiki.shoutcast.com/wiki/SHOUTcast_Getting_Started_Guide  
 ShoutCAST is server software you can run from windows and linux
-
-https://www.pcworld.com/article/190705/start_your_own_internet_radio_station_for_free.html  
-https://www.wowza.com/resources/what-is-streaming  
 
 ### Streaming server software:  
 * http://icecast.org/
@@ -26,28 +27,18 @@ https://www.wowza.com/resources/what-is-streaming
 * streamyard.com
 
 
-**If we do this with our own server:**  
-To make your SHOUTcast system you will need the following software tools and hardware:
-- A computer running on a supported operating system (see section 2.1)
-- Server software like SHOUTcast DNAS Server
-- An input source (Transcoder or Winamp plus Source DSP plug-in)
-- Good bandwidth support for listeners
-- Bandwidth
-
-https://www.pcworld.com/article/190705/start_your_own_internet_radio_station_for_free.html  
-
 > Before you start streaming, you'll need to estimate the size of audience you expect (or want). Your capacity to stream music depends on your Internet connection's upstream speed--the speed at which you can send data to other computers. At faster upstream speeds, you can accommodate more listeners with a higher level of audio quality.
 > Instead - we can sign up for a dedicated radio server: Far less cost, stronger connection
 
 Other hosting  
-https://www.a2hosting.com/shoutcast-hosting
-https://www.siteground.com/whoishostingthis-special?afcode=b970cb6e1a9a290f5103b749a90810f2&campaign=WIHT-streaming
+* https://www.a2hosting.com/shoutcast-hosting
+* https://www.siteground.com/whoishostingthis-special?afcode=b970cb6e1a9a290f5103b749a90810f2&campaign=WIHT-streaming
 
 Is it possible to provide audio and video streaming separately?
 https://www.wowza.com/docs/how-to-mix-audio-and-video-from-different-live-sources-moduleavmix
 
 From streamnerd of Red Light Radio:
-F> or Red Light Radio I'm hosting all live streams from my own servers. You can do the same by installing a VPS or dedicated server with Ubuntu and run a streaming server on there, for example nginx-rtmp, Nimble Streamer or SRS. The streaming server converts the incoming RTMP stream from the broadcaster to a HLS stream which can be embedded on a website with for example Video.js, Clappr or JWplayer).
+> For Red Light Radio I'm hosting all live streams from my own servers. You can do the same by installing a VPS or dedicated server with Ubuntu and run a streaming server on there, for example nginx-rtmp, Nimble Streamer or SRS. The streaming server converts the incoming RTMP stream from the broadcaster to a HLS stream which can be embedded on a website with for example Video.js, Clappr or JWplayer).
 
 > Now the broadcasters need an RTMP encoder, I would suggest to use OBS for this (obsproject.com). Here you put in the server hostname and stream key and then you can broadcast. In OBS you can choose the video source, for example a webcam or a HDMI capture device. You can also choose the audio source, for best results use an external audio interface.
 
@@ -72,7 +63,7 @@ More about rtmp module
 * https://github.com/arut/nginx-rtmp-module
 * rtmp directives documentation https://github.com/arut/nginx-rtmp-module/wiki/Directives
 
-https://hackernoon.com/nginx-nginx-rtmp-module-ffmpeg-build-live-video-streaming-server-88a52f7bab6f. 
+https://hackernoon.com/nginx-nginx-rtmp-module-ffmpeg-build-live-video-streaming-server-88a52f7bab6f  
 Multiple streams/multiplex https://ricardobalk.nl/blog/RTMP%20Multiplexer%20with%20Nginx.html
 
 https://www.wowza.com/docs/set-up-wowza-streaming-engine-on-google-cloud-platform?fbclid=IwAR3SwxRhODGf4jNfbADzn7PLV69d-AFUyKHe86Qat5fVZocn70gN6aJhm7U
@@ -80,7 +71,6 @@ License ET1E4-QvQpj-ettf4-nHmFV-7j9kn-wAWk8-7R64MFcrHwzm
 
 Docker image. 
 https://hub.docker.com/r/tiangolo/nginx-rtmp/
-
 
 Streaming players
 https://www.dacast.com/blog/mpeg-dash-vs-hls-what-you-should-know/

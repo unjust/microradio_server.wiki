@@ -55,7 +55,8 @@ We use OBS to send audio/video to the server.
 https://obsproject.com/  
 
 To select the video source create a new Video Capture Device under the sources window.
-![](https://user-images.githubusercontent.com/19562979/78507421-82417c80-7745-11ea-94b7-b49665edac33.png)\n
+![](https://user-images.githubusercontent.com/19562979/78507421-82417c80-7745-11ea-94b7-b49665edac33.png)
+
 Select the desired video capturing device and the devices resolution (1280x720)
 
 In settings/stream select "Custom.." service and for server use use `rtmp://SERVER_IP/NAME_OF_STREAM_APP` 

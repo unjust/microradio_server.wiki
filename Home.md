@@ -46,17 +46,26 @@ Info on configs:
 https://www.iamjack.co.uk/blog/post/setting-multistream-server-nginx
 https://ricardobalk.nl/blog/RTMP%20Multiplexer%20with%20Nginx.html
 
+### Speed test to Google Compute Engine Brazil servers
+http://cloudharmony.com/speedtest-for-google:compute-southamerica-east1
 
 ### OBS 
 
 We use OBS to send audio/video to the server.
 https://obsproject.com/  
 
-In settings, use `rtmp://SERVER_IP/NAME_OF_STREAM_APP` 
-and input a key (sometimes we skip this key) 
+To select the video source create a new Video Capture Device under the sources window.
+![](https://user-images.githubusercontent.com/19562979/78507421-82417c80-7745-11ea-94b7-b49665edac33.png)
+Select the desired video capturing device and the devices resolution (1280x720)
+
+In settings/stream select "Custom.." service and for server use use `rtmp://SERVER_IP/NAME_OF_STREAM_APP` 
+At the moment we should leave the Stream key field blank.
 
 Example `rtmp://36.109.22.103/live`  
-then go to `rtmp://36.109.22.103/live/KEY` to receive the stream.
+The stream can be viewed at the same address.
+
+In settings/Output set the Video Bitrate to 5000k.
+In settings/video select 1280x720 for Base and Output resolution. Set the FPS to 24.
 
 We are working on ways for different people / multiple machines to contribute.  
 [More about that here](https://github.com/unjust/radio_molecula/wiki/Collaborating-with-OBS)

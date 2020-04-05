@@ -24,3 +24,7 @@ Under Sources, you should now see the NDI as an option, choose that and then sel
 
 For using two computers in the same space, with VJ software on one and OBS on another, it should be possible to wire computers with an ethernet cable to share the screen inputs using NDI Scan Converter (need to try this like when we did visuals for the event).  
 Download the NDI tools https://ndi.tv/tools/ Scan Converter.
+
+## Stream with phones
+Larix broadcaster app - larix broadcaster 
+iRIg series soundcards to plug right into phone

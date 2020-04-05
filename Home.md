@@ -49,14 +49,17 @@ https://ricardobalk.nl/blog/RTMP%20Multiplexer%20with%20Nginx.html
 
 ### OBS 
 
+We use OBS to send audio/video to the server.
 https://obsproject.com/  
-In settings, use `rtmp://SERVER_IP/NAME_OF_STREAM` and input a key (sometimes we skip this key) 
+
+In settings, use `rtmp://SERVER_IP/NAME_OF_STREAM_APP` 
+and input a key (sometimes we skip this key) 
 
 Example `rtmp://36.109.22.103/live`  
 then go to `rtmp://36.109.22.103/live/KEY` to receive the stream.
 
 We are working on ways for different people / multiple machines to contribute.  
-More about that here.
+[More about that here](https://github.com/unjust/radio_molecula/wiki/Collaborating-with-OBS)
 
 ## Website
 

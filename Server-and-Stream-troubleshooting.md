@@ -94,6 +94,7 @@ Get into the container and look around.
 View logs on the rtmp-nginx instance at `/var/log/nginx/error.log` `/var/log/nginx/access.log`
 
 `/usr/local/nginx` on the instance has files...
+`/usr/local/nginx/logs` has logs
 
 Maybe restart nginx with...
 
